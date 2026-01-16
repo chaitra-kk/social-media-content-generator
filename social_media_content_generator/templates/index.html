@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Social Media Content Generator</title>
+</head>
+<body>
+
+    <h2>AI Social Media Content Generator</h2>
+
+    <form action="/generate" method="post">
+
+        <label>Enter Topic:</label><br>
+        <input type="text" name="topic" required><br><br>
+
+        <label>Select Platform:</label><br>
+        <select name="platform">
+            <option>Instagram</option>
+            <option>Twitter</option>
+            <option>LinkedIn</option>
+        </select><br><br>
+
+        <label>Select Tone:</label><br>
+        <select name="tone">
+            <option>Friendly</option>
+            <option>Professional</option>
+            <option>Promotional</option>
+        </select><br><br>
+
+        <button type="submit">Generate Content</button>
+
+    </form>
+
+</body>
+</html>
